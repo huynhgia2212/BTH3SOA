@@ -1,0 +1,6 @@
+@QLSP_HostAddress = http://localhost:5167
+
+GET {{QLSP_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
